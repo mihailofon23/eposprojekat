@@ -1,0 +1,80 @@
+[
+  {
+    "id": "fire-001",
+    "tip": "požar",
+    "naziv": "Šumski požar – Stara planina",
+    "lokacija": "Stara planina, istočna Srbija",
+    "koordinate": [43.373, 22.597],
+    "nivo_rizika": "visok",
+    "kratak_opis": "Aktivni šumski požar zahvatio oko 150 hektara četinarske šume na Staroj planini.",
+    "detaljan_opis": "Požar je izbio usled dugotrajne suše i visokih temperatura. Zahvaćeno je područje od oko 150 hektara pretežno četinarske šume. Vatrogasne ekipe iz više opština angažovane su na gašenju. Dim se širi ka naseljenim mestima.",
+    "preporuka": "Izbegavajte područje. Zatvorite prozore ako ste u blizini. Pratite obaveštenja MUP-a i Sektora za vanredne situacije.",
+    "datum": "2025-07-15",
+    "izvor": "Sektor za vanredne situacije MUP RS"
+  },
+  {
+    "id": "fire-002",
+    "tip": "požar",
+    "naziv": "Požar u Topličkom okrugu",
+    "lokacija": "Kuršumlija, Toplički okrug",
+    "koordinate": [43.141, 21.268],
+    "nivo_rizika": "srednji",
+    "kratak_opis": "Požar niskog intenziteta u blizini sela južno od Kuršumlije, pod kontrolom.",
+    "detaljan_opis": "Požar je zahvatio suvu travu i nisku vegetaciju na površini od oko 30 hektara. Vatrogasna služba iz Kuršumlije uspešno kontroliše širenje. Nema ugroženih objekata.",
+    "preporuka": "Budite oprezni ako se nalazite u blizini. Ne palite otvoreni oganj. Prijavite svaki dim na broj 193.",
+    "datum": "2025-07-10",
+    "izvor": "Vatrogasna brigada Kuršumlija"
+  },
+  {
+    "id": "fire-003",
+    "tip": "požar",
+    "naziv": "Kontrolisani požar – Kopaonik",
+    "lokacija": "Nacionalni park Kopaonik",
+    "koordinate": [43.286, 20.812],
+    "nivo_rizika": "nizak",
+    "kratak_opis": "Manji požar u zoni Kopaonika, brzo ugašen bez materijalnih posledica.",
+    "detaljan_opis": "Manji požar nastao od nepravilno ugašene vatre kampera u blizini planinarske staze. Požar je lokalizovan i ugašen u roku od 2 sata. Nema štete po šumski fond.",
+    "preporuka": "Poštujte pravila ponašanja u nacionalnom parku. Zabranjeno je loženje vatre van označenih mesta.",
+    "datum": "2025-06-28",
+    "izvor": "JP Nacionalni park Kopaonik"
+  },
+  {
+    "id": "quake-001",
+    "tip": "potres",
+    "naziv": "Zemljotres kod Kraljeva",
+    "lokacija": "Kraljevo, centralna Srbija",
+    "koordinate": [43.726, 20.689],
+    "nivo_rizika": "visok",
+    "kratak_opis": "Zemljotres jačine 4.8 po Rihteru registrovan u blizini Kraljeva.",
+    "detaljan_opis": "Seizmološki zavod Srbije registrovao je zemljotres magnitude 4.8 sa epicentrom 12 km jugozapadno od Kraljeva na dubini od 8 km. Osetio se u širem regionu. Prijavljene manje materijalne štete na starijim objektima.",
+    "preporuka": "Pregledajte objekte za oštećenja. Držite se dalje od oštećenih zgrada. Budite spremni na naknadne potrese. Pozovite 112 u slučaju hitnosti.",
+    "datum": "2025-08-02",
+    "izvor": "Seizmološki zavod Srbije"
+  },
+  {
+    "id": "quake-002",
+    "tip": "potres",
+    "naziv": "Slab potres – Valjevo",
+    "lokacija": "Valjevo, zapadna Srbija",
+    "koordinate": [44.275, 19.891],
+    "nivo_rizika": "srednji",
+    "kratak_opis": "Zemljotres jačine 3.2 registrovan u okolini Valjeva, bez štete.",
+    "detaljan_opis": "Zemljotres magnitude 3.2 registrovan je u 06:15h sa epicentrom 8 km severno od Valjeva. Potres je osetilo stanovništvo u gradu ali nije prijavljeno oštećenje objekata.",
+    "preporuka": "Ostanite mirni. Pregledajte instalacije (gas, voda). Pratite informacije Seizmološkog zavoda.",
+    "datum": "2025-07-20",
+    "izvor": "Seizmološki zavod Srbije"
+  },
+  {
+    "id": "quake-003",
+    "tip": "potres",
+    "naziv": "Mikropotres – Vranje",
+    "lokacija": "Vranje, južna Srbija",
+    "koordinate": [42.551, 21.901],
+    "nivo_rizika": "nizak",
+    "kratak_opis": "Slab zemljotres (2.1) u okolini Vranja, nije osetio stanovništvo.",
+    "detaljan_opis": "Instrumentalno registrovan zemljotres magnitude 2.1 na dubini od 15 km. Potres ovog intenziteta ne predstavlja opasnost i obično nije osetljiv za stanovništvo.",
+    "preporuka": "Nema posebnih mera opreza. Informativno praćenje seizmičke aktivnosti.",
+    "datum": "2025-07-25",
+    "izvor": "Seizmološki zavod Srbije"
+  }
+]

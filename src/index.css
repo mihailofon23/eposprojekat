@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 96%;
+    --foreground: 220 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    --primary: 220 60% 22%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 25% 90%;
+    --secondary-foreground: 220 30% 20%;
+
+    --muted: 210 20% 93%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 30% 88%;
+    --accent-foreground: 220 40% 18%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 25% 88%;
+    --input: 214 25% 88%;
+    --ring: 220 60% 22%;
+
+    --radius: 0.5rem;
+
+    /* Risk colors */
+    --risk-high: 0 72% 51%;
+    --risk-medium: 38 92% 50%;
+    --risk-low: 142 71% 40%;
+    --risk-high-bg: 0 72% 95%;
+    --risk-medium-bg: 38 92% 94%;
+    --risk-low-bg: 142 71% 94%;
+
+    /* Custom accents */
+    --fire: 16 85% 55%;
+    --earthquake: 280 60% 50%;
+    --nav-bg: 220 60% 18%;
+    --nav-foreground: 210 40% 95%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 220 25% 10%;
+    --foreground: 210 40% 95%;
+    --card: 220 25% 14%;
+    --card-foreground: 210 40% 95%;
+    --popover: 220 25% 14%;
+    --popover-foreground: 210 40% 95%;
+    --primary: 210 60% 60%;
+    --primary-foreground: 220 30% 10%;
+    --secondary: 217 20% 20%;
+    --secondary-foreground: 210 40% 90%;
+    --muted: 217 20% 18%;
+    --muted-foreground: 215 20% 60%;
+    --accent: 217 25% 22%;
+    --accent-foreground: 210 40% 90%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 20% 22%;
+    --input: 217 20% 22%;
+    --ring: 210 60% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  font-family: 'Inter', sans-serif !important;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 40px -10px rgba(0,0,0,0.2) !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  min-width: 250px;
+}
+
+.leaflet-popup-close-button {
+  color: hsl(var(--muted-foreground)) !important;
+  font-size: 20px !important;
+  padding: 8px 10px !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground) / 0.3);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--muted-foreground) / 0.5);
+}

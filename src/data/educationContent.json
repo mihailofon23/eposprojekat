@@ -1,0 +1,77 @@
+{
+  "požar": {
+    "naslov": "Šumski požari – Kako postupiti",
+    "ikona": "🔥",
+    "sekcije": [
+      {
+        "naslov": "Pre požara",
+        "stavke": [
+          "Očistite okolinu kuće od suve vegetacije i zapaljivog materijala u krugu od 10 metara.",
+          "Pripremite torbu za hitnu evakuaciju sa dokumentima, lekovima i vodom.",
+          "Upoznajte se sa evakuacionim putevima u vašem mestu.",
+          "Instalirajte detektore dima i proverite da li rade ispravno.",
+          "Držite vrtno crevo ili aparat za gašenje požara u blizini."
+        ]
+      },
+      {
+        "naslov": "Tokom požara",
+        "stavke": [
+          "Odmah pozovite 193 (vatrogasci) ili 112 (opšti hitan poziv).",
+          "Evakuišite se ako postoji opasnost – ne pokušavajte sami da gasite veliki požar.",
+          "Zatvorite sve prozore i vrata da sprečite ulazak dima.",
+          "Koristite vlažnu krpu preko nosa i usta za zaštitu od dima.",
+          "Kretite se nisko jer je vazduh čistiji bliže podu.",
+          "Ne vraćajte se po stvari – život je najvažniji."
+        ]
+      },
+      {
+        "naslov": "Posle požara",
+        "stavke": [
+          "Ne ulazite u izgorele objekte dok nadležni ne potvrde da je bezbedno.",
+          "Pazite na skrivene izvore vatre (tinjanje, žar pod pepelom).",
+          "Fotografišite štetu za osiguravajuće društvo.",
+          "Pratite kvalitet vazduha – dim može biti opasan i nakon gašenja.",
+          "Obratite se Crvenom krstu ili lokalnoj samoupravi za pomoć."
+        ]
+      }
+    ]
+  },
+  "potres": {
+    "naslov": "Zemljotresi – Kako postupiti",
+    "ikona": "🌍",
+    "sekcije": [
+      {
+        "naslov": "Pre potresa",
+        "stavke": [
+          "Pričvrstite teške predmete (police, TV, ogledala) za zid.",
+          "Odredite sigurna mesta u svakoj prostoriji (ispod čvrstog stola, pored nosećeg zida).",
+          "Napravite plan komunikacije sa porodicom za vanredne situacije.",
+          "Pripremite zalihe: voda (3L po osobi dnevno), hrana, baterijska lampa, radio.",
+          "Naučite gde se nalaze ventili za gas i vodu u vašem domu."
+        ]
+      },
+      {
+        "naslov": "Tokom potresa",
+        "stavke": [
+          "SPUSTITE SE, ZAKLON, DRŽITE SE – osnovno pravilo ponašanja.",
+          "Ako ste unutra: sklonite se ispod čvrstog stola ili pored nosećeg zida.",
+          "Ako ste napolju: udaljite se od zgrada, dalekovoda i drveća.",
+          "Ako ste u autu: stanite na bezbedno mesto, ostanite u vozilu.",
+          "Ne koristite liftove!",
+          "Ne trčite napolje tokom potresa – najopasnije su izlazne zone."
+        ]
+      },
+      {
+        "naslov": "Posle potresa",
+        "stavke": [
+          "Očekujte naknadne potrese – budite spremni na ponavljanje.",
+          "Proverite da li ima povređenih oko vas i pružite prvu pomoć.",
+          "Pregledajte instalacije (gas, struja, voda) – zatvorite ako je oštećeno.",
+          "Slušajte radio za zvanične informacije i uputstva.",
+          "Ne ulazite u oštećene zgrade.",
+          "Pozovite 112 samo za hitne situacije – ne preopterećujte telefonske linije."
+        ]
+      }
+    ]
+  }
+}

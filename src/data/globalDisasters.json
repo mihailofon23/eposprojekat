@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gl-001",
+    "datum": "2025-08-10",
+    "lokacija": "Kalifornija, SAD",
+    "zemlja": "SAD",
+    "tip": "požar",
+    "kratak_opis": "Veliki šumski požar u severnoj Kaliforniji zahvatio preko 5.000 hektara.",
+    "link": "https://www.fire.ca.gov"
+  },
+  {
+    "id": "gl-002",
+    "datum": "2025-08-08",
+    "lokacija": "Turska, Antalija",
+    "zemlja": "Turska",
+    "tip": "požar",
+    "kratak_opis": "Šumski požar u blizini turističkih centara na obali Mediterana.",
+    "link": "https://www.afad.gov.tr"
+  },
+  {
+    "id": "gl-003",
+    "datum": "2025-08-05",
+    "lokacija": "Japan, Ishikawa",
+    "zemlja": "Japan",
+    "tip": "potres",
+    "kratak_opis": "Zemljotres magnitude 6.2 pogodio centralnu obalu Japana.",
+    "link": "https://www.jma.go.jp"
+  },
+  {
+    "id": "gl-004",
+    "datum": "2025-07-30",
+    "lokacija": "Čile, Valparaiso",
+    "zemlja": "Čile",
+    "tip": "potres",
+    "kratak_opis": "Potres magnitude 5.8 u regionu Valparaiso, bez žrtava.",
+    "link": "https://www.sismologia.cl"
+  },
+  {
+    "id": "gl-005",
+    "datum": "2025-07-28",
+    "lokacija": "Grčka, Rodos",
+    "zemlja": "Grčka",
+    "tip": "požar",
+    "kratak_opis": "Požar na ostrvu Rodos doveo do evakuacije turista.",
+    "link": "https://www.civilprotection.gr"
+  },
+  {
+    "id": "gl-006",
+    "datum": "2025-07-22",
+    "lokacija": "Indonezija, Sumatra",
+    "zemlja": "Indonezija",
+    "tip": "potres",
+    "kratak_opis": "Snažan potres (7.1) registrovan kod obale Sumatre, upozorenje na cunami.",
+    "link": "https://www.bmkg.go.id"
+  },
+  {
+    "id": "gl-007",
+    "datum": "2025-07-18",
+    "lokacija": "Australija, Novi Južni Vels",
+    "zemlja": "Australija",
+    "tip": "požar",
+    "kratak_opis": "Sezona požara započela ranije nego obično, aktivni požari u NSW.",
+    "link": "https://www.rfs.nsw.gov.au"
+  },
+  {
+    "id": "gl-008",
+    "datum": "2025-07-14",
+    "lokacija": "Italija, Kalabrija",
+    "zemlja": "Italija",
+    "tip": "požar",
+    "kratak_opis": "Šumski požari u južnoj Italiji usled toplotnog talasa.",
+    "link": "https://www.protezionecivile.gov.it"
+  }
+]
